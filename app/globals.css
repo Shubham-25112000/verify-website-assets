@@ -24,3 +24,111 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* High Contrast Mode */
+.high-contrast {
+  --color-bg: #000000;
+  --color-text: #ffffff;
+  --color-border: #ffffff;
+  --color-accent: #ffff00;
+  --color-success: #00ff00;
+  --color-error: #ff0000;
+  --color-warning: #ffaa00;
+}
+
+.high-contrast * {
+  border-color: var(--color-border) !important;
+}
+
+.high-contrast .bg-white {
+  background-color: var(--color-bg) !important;
+  color: var(--color-text) !important;
+}
+
+.high-contrast .bg-gray-50 {
+  background-color: #111111 !important;
+  color: var(--color-text) !important;
+}
+
+.high-contrast .text-gray-600,
+.high-contrast .text-gray-700,
+.high-contrast .text-gray-800,
+.high-contrast .text-gray-900 {
+  color: var(--color-text) !important;
+}
+
+.high-contrast .bg-blue-600,
+.high-contrast .bg-green-600,
+.high-contrast .bg-red-600 {
+  background-color: var(--color-accent) !important;
+  color: #000000 !important;
+}
+
+.high-contrast .text-green-600,
+.high-contrast .text-green-700 {
+  color: var(--color-success) !important;
+}
+
+.high-contrast .text-red-600,
+.high-contrast .text-red-700 {
+  color: var(--color-error) !important;
+}
+
+.high-contrast .text-yellow-600,
+.high-contrast .text-yellow-700,
+.high-contrast .text-amber-700,
+.high-contrast .text-amber-800 {
+  color: var(--color-warning) !important;
+}
+
+/* Keyboard Navigation */
+.keyboard-navigation *:focus {
+  outline: 3px solid #0066cc !important;
+  outline-offset: 2px !important;
+}
+
+.keyboard-navigation .focus\:ring-2:focus {
+  box-shadow: 0 0 0 3px #0066cc !important;
+}
+
+/* Enhanced focus indicators */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+[tabindex]:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px rgba(0, 102, 204, 0.3);
+}
+
+/* Improved text contrast for better readability */
+.text-contrast-high {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.bg-contrast-light {
+  background-color: #f8f9fa;
+}
+
+/* Ensure minimum contrast ratios are met */
+.text-gray-600 {
+  color: #4a5568 !important;
+}
+
+.text-gray-700 {
+  color: #2d3748 !important;
+}
+
+/* Skip link styles */
+.sr-only:focus {
+  position: absolute;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 1rem;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
